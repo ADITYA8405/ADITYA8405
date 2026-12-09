@@ -4,7 +4,7 @@ I build **backend systems in Python** (Django, FastAPI, PostgreSQL), **cross-pla
 Right now I'm focused on production-style backends: Docker, background jobs, CI, safe database access, and deployment.
 
 🌐 **Portfolio:** [aditya-portfolio-henna.vercel.app](https://aditya-portfolio-henna.vercel.app)
-
+  **LinkedIn::**  [https://www.linkedin.com/in/aditya-bilala-jain-0b8244286/]
 ---
 
 ### 🔨 Featured projects
